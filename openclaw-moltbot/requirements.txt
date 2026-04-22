@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+aiosqlite
+chromadb
+sentence-transformers
+torch
+numpy
+python-dotenv
+groq
+apscheduler
+python-multipart
+requests 
+beautifulsoup4
